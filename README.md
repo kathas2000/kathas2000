@@ -2,7 +2,7 @@ Hi, I'm Katha 👋
 
 AI Data Curator & Linguistic Quality Assurance Specialist
 AI4Bharat (IIT Madras) • Bodhan AI
-I specialize in building, curating, and evaluating high-signal multilingual datasets for Indian foundation models and educational AI systems—bridging linguistic rigor with human-in-the-loop (HITL) quality workflows.
+I specialize in building, curating, and evaluating high-signal multilingual datasets for Indian foundation models and educational AI systems - bridging linguistic rigor with human-in-the-loop (HITL) quality workflows.
 
 🔍 Core Focus Areas
 
